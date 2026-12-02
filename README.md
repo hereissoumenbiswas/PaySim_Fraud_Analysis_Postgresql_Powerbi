@@ -129,7 +129,7 @@ Every page answers one business question. All numbers were compared with SQL res
 
 **Software needed:** PostgreSQL with pgAdmin, and Power BI Desktop (install the Npgsql provider if Power BI asks for it).
 
-**Steps**
+## **Steps**
 
 1. Download the dataset from Kaggle (see [`data/README.md`](data/README.md)).
 2. Create a database in PostgreSQL, for example `fraud_analysis`.
@@ -138,4 +138,30 @@ Every page answers one business question. All numbers were compared with SQL res
 5. Open `powerbi/mobile_money_fraud_analysis.pbix` in Power BI Desktop.
 6. Go to **Home → Transform data → Data source settings**, change the server and database to yours, and click **Refresh**.
 
-**SQL scripts**
+## **SQL scripts**
+
+| File | What it does |
+|---|---|
+| `01_database_setup.sql` | Creates the table and imports the CSV |
+| `02_dataset_exploration_and_quality_check.sql` | Explores the data and runs the quality checks |
+| `03_vw_fraud_summary.sql` | Main summary view by type, hour, day and amount band |
+| `04_vw_receiver_type_summary.sql` | Splits transactions by receiver type |
+| `05_vw_fraud_receivers.sql` | Receiver accounts that received fraud |
+| `06_vw_balance_patterns.sql` | Balance patterns on sender and receiver accounts |
+| `07_vw_rule_simulation.sql` | Tests the detection rules |
+| `08_BRD2.sql` | Some business questions solved |
+
+## **Repository structure**
+
+```text
+mobile-money-fraud-analysis-sql-powerbi
+├── README.md
+├── BRD                            Business Requirements Document
+├── data                           sample data and dataset notes
+├── sql_scripts                    7 SQL scripts, in the order to run them
+├── complete_project               Power BI dashboard file (.pbix)
+├── dashboard_screenshots          screenshots of the 10 dashboard pages
+├── documentations                 SQL documentation
+├── findings_and_recommendations   findings, evidence and insights for each page
+└── project_report                 final project report
+```

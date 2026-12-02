@@ -67,7 +67,7 @@ To answer it, the project aims to:
 | Dashboard | Power BI Desktop, DAX measures |
 | Documentations | GitHub 
 
-## 6. Methodology
+# Methodology
 
 ```
 CSV file -> transactions table -> quality checks -> 5 summary views -> DAX -> Power BI dashboard -> findings and recommendations
@@ -88,3 +88,17 @@ CSV file -> transactions table -> quality checks -> 5 summary views -> DAX -> Po
 7. **Rule simulation.** Tested 5 detection rules on flagged, caught, precision and recall.
 
 Rates are always **total frauds divided by total transactions**, never an average of rates.
+
+# Key Findings
+
+| # | Finding | Evidence |
+|---|---|---|
+| 1 | Fraud is small in count but large in money | 0.13% of transactions (8,213 of 6,362,620) but 1.05% of the money (12.06bn) |
+| 2 | Only two transaction types are attacked | TRANSFER 4,097 frauds (0.769%) and CASH_OUT 4,116 (0.184%). PAYMENT, CASH_IN and DEBIT have none |
+| 3 | Night is the riskiest time | Fraud rate is 22.08% at 3 AM and 22.30% at 4 AM. Hours 0 to 5 hold 2,054 frauds (25%) |
+| 4 | Risk rises with the amount | Rate rises from 0.022% (up to 10K) to 2.111% (1M to 10M). No fraud above 10M |
+| 5 | Fraud is steady and spread out | About 265 frauds a day (216 to 320), over 8,169 receivers (only 44 received two) |
+| 6 | The current alert catches almost nothing | 16 of 8,213 frauds (0.19%), and no CASH_OUT fraud |
+| 7 | No single rule is enough | Night rule: 19.10% precision and 25.01% recall. Above 500K: 47.05% recall. |
+
+### Recommendations

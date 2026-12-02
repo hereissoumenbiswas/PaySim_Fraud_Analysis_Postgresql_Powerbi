@@ -58,4 +58,33 @@ To answer it, the project aims to:
 
 **Limitations of the data:** it is simulated, has no customer history, no transaction ID and no currency, and fraud transactions are cancelled, so balance columns can leak the answer.
 
-## 5. Tools and Technologies
+# Tools and Technologies
+
+| Area | Tools |
+|---|---|
+| Database | PostgreSQL, pgAdmin |
+| Analysis | SQL (CTEs, CASE, GROUP BY, HAVING, UNION ALL, CROSS JOIN, subqueries, views) |
+| Dashboard | Power BI Desktop, DAX measures |
+| Documentations | GitHub 
+
+## 6. Methodology
+
+```
+CSV file -> transactions table -> quality checks -> 5 summary views -> DAX -> Power BI dashboard -> findings and recommendations
+```
+
+1. **Data setup.** Created a table with clean column names and imported the CSV.
+
+2. **Data cleaning and quality checks.** Checked missing values, duplicates, valid values, time range, negative amounts and balances. The data was clean, so nothing was deleted. The 16 zero-amount rows were kept and documented.
+
+3. **SQL analysis.** Explored the data and answered each business question with SQL.
+
+4. **Summary views.** Built 5 views that shrink 6.3 million rows into small tables, and checked that each one adds up to the raw table.
+
+5. **Dashboard development.** Loaded only the 5 views into Power BI, created all DAX measures, and built 10 pages (one business question per page, with no relationships between the views).
+
+6. **Validation.** Compared the numbers of every page with the SQL results.
+
+7. **Rule simulation.** Tested 5 detection rules on flagged, caught, precision and recall.
+
+Rates are always **total frauds divided by total transactions**, never an average of rates.

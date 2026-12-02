@@ -182,6 +182,34 @@ mobile-money-fraud-analysis-sql-powerbi
 
 # Conclusion and Future Improvements
 
+## **Conclusion**
+Fraud in this data is small in count but heavy in money. It is concentrated in TRANSFER and CASH_OUT, in the night hours and in larger amounts, and it is steady over time. The current alert is accurate but catches almost nothing (0.19%). Simple rules on amount and time, used together, can catch much more fraud, at the cost of stopping more honest transactions.
+
+## **What I learned**
+
+- Summarizing a large table in SQL views keeps Power BI fast and makes every number traceable.
+- Always compare dashboard numbers with SQL. This caught a measure that read the wrong view.
+- For rare events, rates tell a different story from counts, so both are needed.
+- Results must be read together with the limits of the data.
+
+## **Future improvements**
+
+- Repeat the analysis on real data, with a proper split into training and test periods.
+- Add the combined rule to the rule view and the dashboard.
+- Add customer and receiver history (account age, first-time receiver, usual balance).
+- Build a machine-learning model and compare it with the rules using precision and recall.
+- Automate the refresh of the views and the dashboard, and monitor the rules every month.
+
+## Author
+
+**Soumen Biswas**
+(Data Science graduate, Data Science and Analytics Intern at Zidio Development)
+
+Developed as part of a data science and analytics internship project with Zidio Development (Month Two).
+
+- GitHub: (https://github.com/hereissoumenbiswas)
+- LinkedIn: (https://www.linkedin.com/in/hereissoumenbiswas/?isSelfProfile=true)
+
 
 
 

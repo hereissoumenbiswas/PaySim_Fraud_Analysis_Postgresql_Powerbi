@@ -165,3 +165,26 @@ mobile-money-fraud-analysis-sql-powerbi
 ├── findings_and_recommendations   findings, evidence and insights for each page
 └── project_report                 final project report
 ```
+
+# Limitations and Assumptions
+
+- **The data is simulated.** Patterns are cleaner than in real life, so the results show the method, not real bank performance.
+
+- **Balance columns may leak the answer.** Fraud transactions are cancelled in this dataset, so the balance patterns (Page 8) are not safe to use as rules. The main rules use only amount, type and time.
+
+- **Rules were tested on the same data they were designed from.** No separate test data was used, so real performance would probably be lower.
+
+- **Traffic is very uneven across days.** Daily rates spike on quiet days, and day 31 is 100% fraud only because no honest transactions exist after hour 718.
+
+- **No customer history, no transaction ID and no currency.** Amounts are reported in currency units.
+
+- **SQL and Power BI describe patterns but do not predict.** Machine learning is outside the scope of this project.
+
+# Conclusion and Future Improvements
+
+
+
+
+
+
+

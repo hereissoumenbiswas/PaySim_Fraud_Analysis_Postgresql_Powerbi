@@ -101,4 +101,30 @@ Rates are always **total frauds divided by total transactions**, never an averag
 | 6 | The current alert catches almost nothing | 16 of 8,213 frauds (0.19%), and no CASH_OUT fraud |
 | 7 | No single rule is enough | Night rule: 19.10% precision and 25.01% recall. Above 500K: 47.05% recall. |
 
-### Recommendations
+# Recommendations
+
+1. Replace or widen the current alert, and keep it as a high-confidence rule.
+2. Focus controls on TRANSFER and CASH_OUT, with the strictest checks on TRANSFER.
+3. Add a night rule (0 to 5 AM) and a large-amount rule (above 500K, or 1M if review capacity is limited), and combine them in tiers.
+4. Track money lost as a main KPI, watch the daily fraud count, and track precision and recall every month.
+5. Do not build the plan around blocking receiver accounts. Fraud is spread over thousands of them.
+
+## 8. Dashboard Screenshots
+
+Every page answers one business question. All numbers were compared with SQL results.
+
+### Page 1: Executive Summary
+![Page 1: Executive Summary](https://github.com/hereissoumenbiswas/paysim_fraud_analysis_postgresql_powerbi/blob/main/dashboard_screenshots/01_Executive_Summary.png)
+*Fraud is 0.13% of transactions but 1.05% of the money.*
+
+### Page 2: Business Landscape
+![Page 2: Business Landscape](https://github.com/hereissoumenbiswas/paysim_fraud_analysis_postgresql_powerbi/blob/main/dashboard_screenshots/02_Business_Landscape.png)
+*TRANSFER is 8% of transactions but moves 42% of all money.*
+
+### Page 9: Alert Performance
+![Page 9: Alert Performance](https://github.com/hereissoumenbiswas/paysim_fraud_analysis_postgresql_powerbi/blob/main/dashboard_screenshots/09_Alert_Performance.png)
+*The current alert caught 0.19% of fraud.*
+
+
+
+## 9. How to Use or Reproduce the Project

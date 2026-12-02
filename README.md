@@ -208,7 +208,7 @@ Fraud in this data is small in count but heavy in money. It is concentrated in T
 Developed as part of a data science and analytics internship project with Zidio Development (Month Two).
 
 - GitHub: (https://github.com/hereissoumenbiswas)
-- LinkedIn: (https://www.linkedin.com/in/hereissoumenbiswas/?isSelfProfile=true)
+- LinkedIn: (https://www.linkedin.com/in/hereissoumenbiswas/)
 
 
 

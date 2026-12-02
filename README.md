@@ -5,7 +5,7 @@
 **Tools:**  SQL · PostgreSQL · Power BI · DAX · Dashboard · GitHub &nbsp;|&nbsp; **Dataset:** PaySim &nbsp;|&nbsp; **Status:** Completed
 
 
-# 2. Project Overview
+# Project Overview
 
 This project analyzes 6,362,620 simulated mobile-money transactions to find **where, when and how fraud happens**, to check whether the current fraud alert works, and to compare simple detection rules.
 
@@ -17,7 +17,7 @@ The data is checked and summarized in **PostgreSQL**, and the results are shown 
 - The current alert is almost silent: it fired on only 16 transactions.
 - There is no evidence for new rules: the trade-off between catching fraud and stopping honest customers is not visible.
 
-# 3. Objectives
+# Objectives
 
 The project answers one main question:
 
@@ -31,7 +31,7 @@ To answer it, the project aims to:
 4. Compare candidate rules on how much fraud they catch and how many honest transactions they stop.
 5. Deliver a 10-page dashboard built on validated SQL views.
 
-## 4. Dataset
+# Dataset
 
 | Item | Detail |
 |---|---|
